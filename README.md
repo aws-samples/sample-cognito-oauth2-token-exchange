@@ -322,7 +322,7 @@ Expected claims:
   "custom:original_username": "testuser@example.com",
   "custom:service_identity": "service@tokenexchange.local",
   "custom:token_exchange": "true",
-  "custom:service_scopes": "read:user-profile write:audit-logs"
+  "custom:service_scopes": "read:user-profile read:orders"
 }
 ```
 

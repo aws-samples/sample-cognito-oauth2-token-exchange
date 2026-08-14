@@ -189,7 +189,7 @@ Edit the PreTokenGeneration Lambda to customize service scopes:
 const serviceScopes = [
   'read:user-profile',
   'read:user-permissions', 
-  'write:audit-logs',
+  'read:orders',
   'access:downstream-apis',
   // Add your custom scopes here
   'custom:your-scope'

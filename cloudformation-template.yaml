@@ -570,7 +570,7 @@ Resources:
           const SERVICE_SCOPE_CEILING = [
             'read:user-profile',
             'read:user-permissions',
-            'write:audit-logs',
+            'read:orders',
             'access:downstream-apis'
           ];
 
@@ -856,7 +856,7 @@ Resources:
           const SERVICE_SCOPE_CEILING = [
             'read:user-profile',
             'read:user-permissions',
-            'write:audit-logs',
+            'read:orders',
             'access:downstream-apis'
           ];
           

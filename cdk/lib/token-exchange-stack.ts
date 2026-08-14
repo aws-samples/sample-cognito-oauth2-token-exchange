@@ -386,7 +386,7 @@ export class TokenExchangeStack extends cdk.Stack {
         const SERVICE_SCOPE_CEILING = [
           'read:user-profile',
           'read:user-permissions',
-          'write:audit-logs',
+          'read:orders',
           'access:downstream-apis'
         ];
 
@@ -1010,7 +1010,7 @@ export class TokenExchangeStack extends cdk.Stack {
         const SERVICE_SCOPE_CEILING = [
           'read:user-profile',
           'read:user-permissions',
-          'write:audit-logs',
+          'read:orders',
           'access:downstream-apis'
         ];
         

@@ -70,12 +70,12 @@ assert_eq "H2 down-scope returns 200" "$CODE" "200"
 assert_eq "H2 exchanged scope == requested subset" "$(jwt_claim "$TK" .scope)" "read:user-profile"
 
 # H3: valid multi-scope subset
-R=$(exchange "$AUTH" "grant_type=$GT&subject_token=$UT&subject_token_type=$STT&scope=read:user-profile write:audit-logs")
+R=$(exchange "$AUTH" "grant_type=$GT&subject_token=$UT&subject_token_type=$STT&scope=read:user-profile read:orders")
 CODE=$(echo "$R" | tail -1); TK=$(echo "$R" | sed '$d' | jq -r .access_token)
 assert_eq "H3 multi-scope subset returns 200" "$CODE" "200"
 SC=$(jwt_claim "$TK" .scope)
 assert_has "H3 contains read:user-profile" "$SC" "read:user-profile"
-assert_has "H3 contains write:audit-logs" "$SC" "write:audit-logs"
+assert_has "H3 contains read:orders" "$SC" "read:orders"
 assert_absent "H3 does NOT contain non-requested scope" "$SC" "access:downstream-apis"
 
 echo; echo "=== NON-HAPPY PATH ==="

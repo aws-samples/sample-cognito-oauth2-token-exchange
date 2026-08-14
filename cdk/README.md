@@ -297,7 +297,7 @@ Edit `lib/token-exchange-stack.ts` in the PreTokenGeneration Lambda:
 const serviceScopes = [
   'read:user-profile',
   'read:user-permissions',
-  'write:audit-logs',
+  'read:orders',
   'access:downstream-apis',
   'custom:my-scope',  // Add your scopes
 ];
